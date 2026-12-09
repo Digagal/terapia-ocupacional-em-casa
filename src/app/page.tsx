@@ -337,6 +337,80 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="section delivery-section">
+          <div className="container">
+            <div className="section-heading delivery-heading">
+              <p className="eyebrow">Acesso digital</p>
+              <h2>Como você recebe seu material?</h2>
+              <p>
+                O acesso é digital e simples. Após a confirmação do pagamento,
+                você recebe as instruções para acessar e baixar seus materiais
+                pela Hotmart.
+              </p>
+            </div>
+            <div className="delivery-grid">
+              <article className="delivery-card">
+                <div className="delivery-card-top">
+                  <span className="delivery-step">01</span>
+                  <svg
+                    className="delivery-icon"
+                    viewBox="0 0 32 32"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <rect x="3.5" y="7.5" width="25" height="17" rx="3" />
+                    <path d="M4 13h24M8 20h6" />
+                  </svg>
+                </div>
+                <h3>Faça sua compra</h3>
+                <p>Finalize seu pedido com segurança pela plataforma Hotmart.</p>
+              </article>
+              <article className="delivery-card">
+                <div className="delivery-card-top">
+                  <span className="delivery-step">02</span>
+                  <svg
+                    className="delivery-icon"
+                    viewBox="0 0 32 32"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <rect x="3.5" y="6.5" width="25" height="19" rx="3" />
+                    <path d="m5 9 11 9 11-9" />
+                  </svg>
+                </div>
+                <h3>Receba o e-mail</h3>
+                <p>
+                  Após a confirmação do pagamento, você receberá um e-mail da
+                  Hotmart com as orientações para acessar seu produto.
+                </p>
+              </article>
+              <article className="delivery-card">
+                <div className="delivery-card-top">
+                  <span className="delivery-step">03</span>
+                  <svg
+                    className="delivery-icon"
+                    viewBox="0 0 32 32"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path d="M16 4.5v15m0 0 5.5-5.5M16 19.5l-5.5-5.5" />
+                    <path d="M6 20v5.5A2.5 2.5 0 0 0 8.5 28h15a2.5 2.5 0 0 0 2.5-2.5V20" />
+                  </svg>
+                </div>
+                <h3>Acesse e baixe</h3>
+                <p>
+                  Entre na plataforma Hotmart e faça o download do guia
+                  principal e dos materiais complementares.
+                </p>
+              </article>
+            </div>
+            <p className="delivery-note">
+              Não encontrou o e-mail? Verifique também as caixas de spam, lixo
+              eletrônico ou promoções.
+            </p>
+          </div>
+        </section>
+
         <section className="section faq">
           <div className="container faq-grid">
             <div className="faq-heading">

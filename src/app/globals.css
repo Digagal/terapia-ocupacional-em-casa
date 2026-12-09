@@ -921,6 +921,91 @@ h2 {
   }
 }
 
+.delivery-section {
+  background: var(--cream);
+}
+
+.delivery-heading {
+  max-width: 720px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.delivery-heading h2 {
+  color: var(--green);
+}
+
+.delivery-heading > p:last-child {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #627067;
+  font-size: 17px;
+}
+
+.delivery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.delivery-card {
+  padding: 30px;
+  background: var(--white);
+  border: 1px solid rgba(145, 169, 145, 0.3);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(41, 76, 61, 0.07);
+}
+
+.delivery-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.delivery-step {
+  color: var(--terracotta);
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.delivery-icon {
+  width: 52px;
+  height: 52px;
+  padding: 12px;
+  color: var(--green);
+  background: rgba(145, 169, 145, 0.18);
+  border-radius: 50%;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.delivery-card h3 {
+  margin: 0 0 8px;
+  color: var(--green);
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.delivery-card p {
+  margin: 0;
+  color: #627067;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.delivery-note {
+  max-width: 760px;
+  margin: 30px auto 0;
+  color: var(--green);
+  font-size: 14px;
+  text-align: center;
+}
+
 .faq {
   background: var(--white);
 }
@@ -1040,6 +1125,11 @@ footer {
 
   .section { padding: 76px 0; }
   .section-heading { margin-bottom: 34px; }
+  .delivery-grid { grid-template-columns: 1fr; gap: 14px; }
+  .delivery-card { padding: 24px; }
+  .delivery-card-top { margin-bottom: 18px; }
+  .delivery-heading > p:last-child { font-size: 15px; }
+  .delivery-note { margin-top: 22px; font-size: 13px; }
   .challenge-grid {
     gap: 20px;
   }
