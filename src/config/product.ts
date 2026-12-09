@@ -1,9 +1,7 @@
 export const productConfig = {
   name: "Terapia Ocupacional em Casa",
   price: "R$ 37,90",
-  hotmartUrl:
-    process.env.NEXT_PUBLIC_HOTMART_URL ||
-    "https://pay.hotmart.com/X108866560M",
+  hotmartUrl: "https://pay.hotmart.com/X108866560M?checkoutMode=10",
   metaPixelId:
     process.env.NEXT_PUBLIC_META_PIXEL_ID || "152530646309734",
 };
