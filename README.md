@@ -1,36 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Terapia Ocupacional em Casa
 
-## Getting Started
+Landing page em Next.js com App Router, TypeScript e Tailwind CSS.
 
-First, run the development server:
+## Desenvolvimento
 
-```bash
+```powershell
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Variaveis de ambiente
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Os valores oficiais ja estao definidos na configuracao central do produto. Para sobrescreve-los localmente ou em outro ambiente, defina:
 
-## Learn More
+- `NEXT_PUBLIC_HOTMART_URL`: URL oficial do checkout da Hotmart.
+- `NEXT_PUBLIC_META_PIXEL_ID`: ID oficial do Meta Pixel; registra somente `PageView` ao carregar a pagina.
 
-To learn more about Next.js, take a look at the following resources:
+As variaveis de ambiente podem sobrescrever esses padroes sem alterar a configuracao central.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Verificar o Pixel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Use a extensao Meta Pixel Helper ou a opcao Eventos de Teste do Gerenciador de Eventos e carregue a pagina de vendas. Deve aparecer somente um `PageView`. O checkout da Hotmart e externo e nao recebe o Pixel desta pagina.
