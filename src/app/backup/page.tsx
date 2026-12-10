@@ -184,9 +184,9 @@ export default function Home() {
               <h2>Conhecimento organizado para acompanhar a rotina real da família.</h2>
             </div>
             <div className="ebook-facts" aria-label="Características do ebook">
-              <div><strong>84</strong><span>páginas</span></div>
+              <div><strong>100</strong><span>páginas</span></div>
               <div><strong>10</strong><span>capítulos</span></div>
-              <div><strong>1</strong><span>banco de atividades práticas</span></div>
+              <div><strong>42</strong><span>atividades práticas</span></div>
             </div>
             <div className="topics-grid">
               {topics.map((topic, index) => (
@@ -325,7 +325,7 @@ export default function Home() {
                 Conheça conceitos educativos e possibilidades de apoio para participar com mais consciência do desenvolvimento e da rotina da criança.
               </p>
               <p className="offer-kit-list">
-                Ebook de 84 páginas + Rotina Visual Infantil + Cartões de Atividades + Diário de Observação Familiar + Guia de Materiais Acessíveis.
+                Ebook com 100 páginas, 10 capítulos e 42 atividades práticas + Rotina Visual Infantil + Cartões de Atividades + Diário de Observação Familiar + Guia de Materiais Acessíveis.
               </p>
               <div className="offer-price">
                 <span>Acesso ao guia</span>

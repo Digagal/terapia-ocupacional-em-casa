@@ -257,9 +257,9 @@ export default function NovaPage() {
           <nav className={styles.navigation} aria-label="Navegação principal">
             <a href="#guia">O guia</a>
             <a href="#materiais">Materiais</a>
-            <CheckoutLink className={styles.navCta}>
+            <a className={styles.navCta} href="#guia">
               Quero conhecer o guia <span aria-hidden="true">↗</span>
-            </CheckoutLink>
+            </a>
           </nav>
         </div>
       </header>
@@ -273,7 +273,7 @@ export default function NovaPage() {
                 Um guia digital para famílias
               </p>
               <h1>
-                O desenvolvimento infantil{" "}
+                O{"\u00a0"}desenvolvimento infantil{" "}
                 <em>também acontece em casa.</em>
               </h1>
               <p className={styles.heroLead}>
@@ -613,7 +613,7 @@ export default function NovaPage() {
               <h3>Um guia para famílias que querem compreender mais.</h3>
               <ul className={styles.offerList}>
                 <li>Ebook com 100 páginas, {chapters.length} capítulos e 42 fichas práticas ilustradas.</li>
-                <li>Banco de atividades educativas.</li>
+                <li>Banco com 42 atividades práticas organizadas em fichas ilustradas.</li>
                 {bonusShowcase.map((bonus) => (
                   <li key={bonus.name}>{bonus.name}</li>
                 ))}
