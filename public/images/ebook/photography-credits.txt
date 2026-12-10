@@ -1,0 +1,23 @@
+Photographs used on /nova
+
+All three photographs below are hosted locally in this project and are credited
+to their respective contributors. Pexels marks each image as free to use.
+The Pexels License permits use and modification for commercial purposes,
+including websites and product promotion; attribution is not required.
+
+1. family-brincadeira-pexels-12788412.jpg
+   Photographer: Mizuno K
+   Source: https://www.pexels.com/photo/mother-and-son-sitting-on-a-floor-and-playing-with-toys-12788412/
+   Direct asset: https://images.pexels.com/photos/12788412/pexels-photo-12788412.jpeg
+
+2. participacao-familiar-pexels-4474039.jpg
+   Photographer: Ketut Subiyanto
+   Source: https://www.pexels.com/photo/ethnic-mother-sitting-at-table-and-watching-paintings-of-little-kids-4474039/
+   Direct asset: https://images.pexels.com/photos/4474039/pexels-photo-4474039.jpeg
+
+3. ferias-atividades-criativas-pexels-7104393.jpg
+   Photographer: RDNE Stock project
+   Source: https://www.pexels.com/photo/a-family-art-activities-at-home-7104393/
+   Direct asset: https://images.pexels.com/photos/7104393/pexels-photo-7104393.jpeg
+
+License: https://www.pexels.com/license/
