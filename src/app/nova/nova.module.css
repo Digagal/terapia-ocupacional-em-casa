@@ -214,8 +214,8 @@
   max-width: 500px;
   margin: 24px 0 0;
   color: #56645c;
-  font-size: 16px;
-  line-height: 1.8;
+  font-size: 20px;
+  line-height: 1.7;
 }
 
 .primaryButton,
@@ -260,7 +260,8 @@
   max-width: 410px;
   margin: 13px 0 0;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 13px;
+  line-height: 1.6;
 }
 
 .heroFacts {
@@ -293,8 +294,8 @@
 
 .heroFacts span {
   color: var(--muted);
-  font-size: 10px;
-  line-height: 1.25;
+  font-size: 16px;
+  line-height: 1.35;
 }
 
 .heroStage {
@@ -753,7 +754,7 @@
   border-top: 1px solid rgba(36, 67, 55, 0.18);
   color: var(--forest);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .heroTicker i {
@@ -824,10 +825,10 @@
 
 .editorialCopy > p:not(.eyebrow) {
   max-width: 530px;
-  margin: 22px 0 0;
+  margin: 24px 0 0;
   color: var(--muted);
-  font-size: 15px;
-  line-height: 1.8;
+  font-size: 19px;
+  line-height: 1.75;
 }
 
 .editorialQuestions {
@@ -839,11 +840,12 @@
 
 .editorialQuestions p {
   margin: 0;
-  padding: 12px 0;
+  padding: 14px 0;
   border-bottom: 1px solid rgba(36, 67, 55, 0.18);
   color: var(--forest);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 16px;
+  font-size: 17px;
+  line-height: 1.45;
 }
 
 .editorialQuestions span {
@@ -860,7 +862,7 @@
   padding-bottom: 5px;
   border-bottom: 1px solid rgba(36, 67, 55, 0.5);
   color: var(--forest) !important;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -926,7 +928,8 @@
   max-width: 580px;
   margin: 20px auto 0;
   color: rgba(255, 255, 255, 0.75);
-  font-size: 14px;
+  font-size: 19px;
+  line-height: 1.7;
 }
 
 .methodPath {
@@ -992,7 +995,8 @@
   max-width: 245px;
   margin: 8px 0 0;
   color: rgba(255, 255, 255, 0.7);
-  font-size: 12px;
+  font-size: 16px;
+  line-height: 1.55;
 }
 
 .methodFootnote {
@@ -1000,7 +1004,8 @@
   z-index: 1;
   margin: 54px 0 0;
   color: rgba(255, 255, 255, 0.56);
-  font-size: 10px;
+  font-size: 13px;
+  line-height: 1.6;
   text-align: center;
 }
 
@@ -1097,8 +1102,8 @@
 .guideCopy > p:not(.eyebrow) {
   margin: 20px 0 0;
   color: var(--muted);
-  font-size: 14px;
-  line-height: 1.8;
+  font-size: 19px;
+  line-height: 1.7;
 }
 
 .chapterListHeading {
@@ -1123,7 +1128,7 @@
 }
 
 .chapterList li {
-  min-height: 42px;
+  min-height: 52px;
   display: grid;
   grid-template-columns: 24px 1fr;
   align-items: center;
@@ -1131,8 +1136,8 @@
   border-bottom: 1px solid rgba(36, 67, 55, 0.12);
   color: #415248;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 11px;
-  line-height: 1.3;
+  font-size: 16px;
+  line-height: 1.45;
 }
 
 .chapterList li > span {
@@ -1170,8 +1175,8 @@
   max-width: 420px;
   margin: 0 0 3px;
   color: var(--muted);
-  font-size: 13px;
-  line-height: 1.8;
+  font-size: 19px;
+  line-height: 1.7;
 }
 
 .activityCatalog {
@@ -1242,7 +1247,7 @@
   margin: 12px 0;
   color: var(--forest);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1.45;
 }
 
@@ -1250,7 +1255,7 @@
   display: inline-flex;
   gap: 7px;
   color: var(--muted);
-  font-size: 10px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -1409,7 +1414,7 @@
   background: rgba(245, 240, 231, 0.94);
   color: var(--forest);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 17px;
+  font-size: 19px;
 }
 
 .routineCopy {
@@ -1425,8 +1430,8 @@
 .routineCopy > p:not(.eyebrow) {
   margin: 19px 0 0;
   color: #5b6b61;
-  font-size: 14px;
-  line-height: 1.8;
+  font-size: 19px;
+  line-height: 1.7;
 }
 
 .routineMoments {
@@ -1440,13 +1445,14 @@
   border-bottom: 1px solid rgba(36, 67, 55, 0.2);
   color: var(--forest);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
+  font-size: 18px;
 }
 
-.routineCopy .educationalNote {
+.routineCopy > p.educationalNote {
   color: var(--forest);
-  font-size: 11px;
+  font-size: 19px;
   font-weight: 700;
+  line-height: 1.6;
 }
 
 .offer {
@@ -1582,7 +1588,8 @@
   position: relative;
   padding-left: 19px;
   color: #536159;
-  font-size: 12px;
+  font-size: 18px;
+  line-height: 1.55;
 }
 
 .offerList li::before {
@@ -1643,15 +1650,15 @@
 .offerGuarantee p {
   margin: 0;
   color: #53675c;
-  font-size: 10px;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 1.6;
 }
 
 .offerGuarantee strong {
   display: block;
   margin-bottom: 2px;
   color: var(--forest-deep);
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .offerButton {
@@ -1662,7 +1669,7 @@
 .offerFinePrint {
   margin: 13px 0 0;
   color: var(--muted);
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.6;
   text-align: center;
 }
@@ -1678,7 +1685,8 @@
   border-top: 1px solid rgba(36, 67, 55, 0.18);
   border-bottom: 1px solid rgba(36, 67, 55, 0.18);
   color: var(--forest);
-  font-size: 10px;
+  font-size: 14px;
+  line-height: 1.5;
   font-weight: 700;
 }
 
@@ -1706,8 +1714,8 @@
   max-width: 370px;
   margin: 18px 0 0;
   color: var(--muted);
-  font-size: 13px;
-  line-height: 1.8;
+  font-size: 17px;
+  line-height: 1.7;
 }
 
 .faqList details {
@@ -1724,7 +1732,8 @@
   color: var(--forest-deep);
   cursor: pointer;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 16px;
+  font-size: 17px;
+  line-height: 1.45;
   list-style: none;
 }
 
@@ -1750,8 +1759,8 @@
   max-width: 650px;
   margin: -4px 40px 20px 0;
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.75;
+  font-size: 16px;
+  line-height: 1.65;
 }
 
 .finalCta {
@@ -1816,7 +1825,8 @@
   max-width: 510px;
   margin: 21px 0 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 17px;
+  line-height: 1.7;
 }
 
 .primaryButtonLight {
@@ -1860,7 +1870,8 @@
   max-width: 420px;
   margin: 0;
   color: rgba(255, 255, 255, 0.66);
-  font-size: 10px;
+  font-size: 13px;
+  line-height: 1.6;
 }
 
 .footerTop {
@@ -2101,7 +2112,7 @@
 
   .heroLead {
     margin-top: 15px;
-    font-size: 14px;
+    font-size: 18px;
   }
 
   .heroCopy > .primaryButton {
@@ -2111,7 +2122,7 @@
 
   .heroDisclaimer {
     max-width: none;
-    font-size: 10px;
+    font-size: 14px;
   }
 
   .heroFacts {
@@ -2136,17 +2147,18 @@
   }
 
   .heroFacts span {
-    font-size: 9px;
+    font-size: 16px;
   }
 
   .heroTicker {
     width: calc(100% - 36px);
     justify-content: flex-start;
     gap: 14px;
-    overflow: hidden;
+    overflow-x: auto;
     margin-top: 4px;
     padding: 13px 0;
-    font-size: 11px;
+    font-size: 14px;
+    scrollbar-width: thin;
     white-space: nowrap;
   }
 
@@ -2172,6 +2184,14 @@
     font-size: clamp(37px, 9.5vw, 48px);
   }
 
+  .editorialCopy > p:not(.eyebrow) {
+    font-size: 18px;
+  }
+
+  .editorialQuestions p {
+    font-size: 16px;
+  }
+
   .method {
     padding: 74px 0 44px;
   }
@@ -2187,7 +2207,7 @@
 
   .methodIntro > p:last-child {
     margin-top: 14px;
-    font-size: 13px;
+    font-size: 18px;
   }
 
   .methodPath {
@@ -2232,12 +2252,13 @@
   .methodPath p {
     max-width: 220px;
     margin-top: 5px;
-    font-size: 11px;
+    font-size: 16px;
   }
 
   .methodFootnote {
     width: calc(100% - 36px);
     margin: 20px auto 0;
+    font-size: 14px;
     text-align: left;
   }
 
@@ -2300,6 +2321,10 @@
     font-size: clamp(37px, 9.5vw, 49px);
   }
 
+  .guideCopy > p:not(.eyebrow) {
+    font-size: 18px;
+  }
+
   .chapterList {
     grid-template-columns: 1fr 1fr;
     gap: 0 11px;
@@ -2309,7 +2334,7 @@
     min-height: 55px;
     grid-template-columns: 19px 1fr;
     gap: 5px;
-    font-size: 10px;
+    font-size: 16px;
   }
 
   .activitySection {
@@ -2332,7 +2357,7 @@
   }
 
   .activityHeading > p {
-    font-size: 12px;
+    font-size: 18px;
   }
 
   .activityCatalog {
@@ -2375,11 +2400,12 @@
 
   .catalogNote p {
     margin: 8px 0 15px;
-    font-size: 19px;
+    font-size: 18px;
   }
 
   .catalogNote a {
     margin-left: 0;
+    font-size: 16px;
   }
 
   .bonusSection {
@@ -2398,7 +2424,7 @@
   }
 
   .bonusHeader > p {
-    font-size: 12px;
+    font-size: 18px;
   }
 
   .bonusGrid {
@@ -2457,6 +2483,10 @@
 
   .routineCopy h2 {
     font-size: clamp(38px, 9.5vw, 49px);
+  }
+
+  .routineCopy > p:not(.eyebrow) {
+    font-size: 18px;
   }
 
   .offer {
@@ -2526,7 +2556,7 @@
   }
 
   .offerList li {
-    font-size: 11px;
+    font-size: 18px;
   }
 
   .offerPrice strong {
@@ -2538,7 +2568,7 @@
     flex-direction: column;
     gap: 8px;
     padding: 15px 4px;
-    font-size: 10px;
+    font-size: 14px;
   }
 
   .deliveryStrip i {
@@ -2556,12 +2586,16 @@
     font-size: clamp(39px, 10vw, 52px);
   }
 
+  .faqIntro > p:last-child {
+    font-size: 16px;
+  }
+
   .faqList summary {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .faqList details p {
-    font-size: 11px;
+    font-size: 16px;
   }
 
   .finalCta {
@@ -2579,7 +2613,7 @@
   }
 
   .finalContent > p:not(.eyebrow) {
-    font-size: 12px;
+    font-size: 16px;
   }
 
   .primaryButtonLight {
@@ -2599,6 +2633,7 @@
   .footerInner > p {
     flex-basis: 100%;
     order: 2;
+    font-size: 13px;
   }
 
   .footerTop {
@@ -2634,8 +2669,8 @@
 
   .heroTicker {
     width: calc(100% - 28px);
-    gap: 10px;
-    font-size: 10px;
+    gap: 8px;
+    font-size: 13px;
   }
 
   .editorialImage {
@@ -3181,7 +3216,7 @@
   padding: 12px 15px;
   background: rgba(255, 249, 239, 0.95);
   color: #286254;
-  font-size: 9px;
+  font-size: 15px;
   font-weight: 800;
   letter-spacing: 0.12em;
   line-height: 1.5;
@@ -3206,8 +3241,8 @@
 .holidayCopy > p:not(.eyebrow) {
   margin: 18px 0 0;
   color: #52685e;
-  font-size: 14px;
-  line-height: 1.75;
+  font-size: 19px;
+  line-height: 1.7;
 }
 
 .holidayIdeas {
@@ -3224,9 +3259,9 @@
   padding: 13px 12px 13px 27px;
   border-top: 1px solid rgba(40, 98, 84, 0.22);
   color: #286254;
-  font-size: 12px;
+  font-size: 18px;
   font-weight: 650;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .holidayIdeas li::before {
@@ -3240,10 +3275,10 @@
   content: "";
 }
 
-.holidayCopy .holidayNote {
+.holidayCopy > p.holidayNote {
   margin-top: 16px;
   color: #536a5e;
-  font-size: 11px;
+  font-size: 19px;
   line-height: 1.6;
 }
 
@@ -3276,7 +3311,7 @@
     left: 15px;
     max-width: calc(100% - 30px);
     padding: 10px 12px;
-    font-size: 8px;
+    font-size: 15px;
   }
 
   .holidayCopy {
@@ -3287,8 +3322,16 @@
     font-size: clamp(37px, 9.2vw, 48px);
   }
 
+  .holidayCopy > p:not(.eyebrow) {
+    font-size: 18px;
+  }
+
   .holidayIdeas {
     gap: 6px 12px;
+  }
+
+  .holidayCopy > p.holidayNote {
+    font-size: 18px;
   }
 }
 
@@ -3428,14 +3471,24 @@
 
 .catalogCard figcaption strong {
   color: var(--forest-deep);
-  font-size: 14px;
-  line-height: 1.3;
+  font-size: 18px;
+  line-height: 1.4;
 }
 
 .catalogCard figcaption span {
   color: var(--muted);
-  font-size: 10px;
-  line-height: 1.4;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+  .catalogCard figcaption strong {
+    font-size: 17px;
+  }
+
+  .catalogCard figcaption span {
+    font-size: 16px;
+  }
 }
 
 .catalogNote {
@@ -3523,7 +3576,7 @@
 }
 
 .bonusFeatureCopy h3 {
-  font-size: clamp(20px, 2.3vw, 29px);
+  font-size: clamp(22px, 2.3vw, 31px);
 }
 
 @media (max-width: 1020px) {
@@ -4368,7 +4421,7 @@
   margin: 13px 0 10px;
   color: var(--forest-deep);
   font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-  font-size: clamp(20px, 2.15vw, 28px);
+  font-size: clamp(22px, 2.15vw, 30px);
   font-weight: 800;
   letter-spacing: -0.035em;
   line-height: 1.12;
@@ -4377,8 +4430,8 @@
 .bonusFeatureCopy p {
   margin: 0;
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.7;
+  font-size: 19px;
+  line-height: 1.65;
 }
 
 .bonusFeature2 .bonusFeatureCopy,
@@ -4471,12 +4524,12 @@
 
   .bonusFeatureCopy h3 {
     margin: 9px 0 7px;
-    font-size: clamp(16px, 4.7vw, 22px);
+    font-size: clamp(18px, 4.7vw, 24px);
   }
 
   .bonusFeatureCopy p {
-    font-size: 10px;
-    line-height: 1.55;
+    font-size: 18px;
+    line-height: 1.5;
   }
 }
 
